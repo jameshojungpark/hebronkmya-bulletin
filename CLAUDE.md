@@ -44,7 +44,7 @@
     .card — 목장 나눔       # 나눔 질문 (항상 메인 컬럼에, 사이드바 아님)
   </main>
   <aside class="sidebar">    # 한 컬럼이라 메인 아래에 이어짐
-    .card — 정보            # 장소, 예배시간, 목사, 인스타 (이메일 없음)
+    .card — 정보            # 장소, 예배시간, 인스타 (이메일 없음, 목사 row는 주석 처리됨)
   </aside>
 </div>
 <footer>                    # 한 줄만: Hebron KM Young Adults · 헤브론KM 청년부
