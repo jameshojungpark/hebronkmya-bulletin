@@ -275,6 +275,47 @@ footer {
   background: linear-gradient(transparent 60%, var(--marker) 60%);
 }
 
+.ann-note {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+.ev {
+  background: var(--soft);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-top: 8px;
+}
+
+.ev-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ev-when {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 1px 0 4px;
+}
+
+.ev ul {
+  margin: 0;
+  padding-left: 1.1em;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--body);
+}
+
+.ev strong {
+  color: var(--ink);
+  font-weight: 700;
+  background: linear-gradient(transparent 60%, var(--marker) 60%);
+}
+
 .qt-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
